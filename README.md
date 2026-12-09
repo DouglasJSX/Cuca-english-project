@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Cuca English Project
 
-## Getting Started
+An educational web application commissioned by an English teacher to organize classes, exercises and learning activities. This paid freelance project was developed independently with AI assistance.
 
-First, run the development server:
+## Features
+
+- Administrative dashboard for managing classes and exercises.
+- Student access and exercise participation.
+- Exercise formats including flashcards, matching, translation, multiple choice and fill-in-the-blank.
+- Authentication and data integration with Supabase.
+- Rich text editing with Tiptap.
+
+## Technology stack
+
+JavaScript, React, Next.js, Tailwind CSS, Supabase and Tiptap.
+
+## Project structure
+
+- `src/app/`: application routes, dashboard and student pages.
+- `src/components/`: reusable interface and exercise components.
+- `src/hooks/`: application hooks.
+- `src/lib/`: authentication, Supabase integration and utilities.
+
+## Local development
+
+Install Node.js and npm, then run:
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Configure a local `.env.local` file with your own Supabase project settings:
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+```dotenv
+NEXT_PUBLIC_SUPABASE_URL=your-project-url
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your-public-anon-key
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+A compatible database schema and access policies are required for the complete application. Do not use production credentials or student data for local testing.
 
-## Learn More
+Open http://localhost:3000.
 
-To learn more about Next.js, take a look at the following resources:
+## Application
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+https://english-by-cuca.vercel.app
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Development context
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project was delivered as a freelance engagement using AI-assisted development. The repository documents the application stack rather than implying independent mastery of every dependency.
